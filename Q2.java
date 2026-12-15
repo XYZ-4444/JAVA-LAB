@@ -64,15 +64,15 @@ class Q2 {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
 
-        int n = sc.nextInt();
+        int n = scanner.nextInt();
         Node head = null;
         Node tail = null;
 
         // Create doubly linked list
         for (int i = 0; i < n; i++) {
-            Node newNode = new Node(sc.nextInt());
+            Node newNode = new Node(scanner.nextInt());
 
             if (head == null) {
                 head = newNode;
@@ -84,8 +84,8 @@ class Q2 {
             tail = newNode;
         }
 
-        int x = sc.nextInt();
-        int y = sc.nextInt();
+        int x = scanner.nextInt();
+        int y = scanner.nextInt();
 
         head = insertBeginning(head, x);
         head = insertEnd(head, y);
